@@ -22,7 +22,13 @@ sections:
         paper_url: https://doi.org/10.1109/ASCC70886.2026.11701764
         code_url: https://github.com/jobalchi/RLMPC
   - title: Preprints
-    message: Publications will be added here.
+    entries:
+      - title: Learning to Learn Uncertainty-Aware Opponent Models for Overtaking in Autonomous Racing
+        thumbnail: /assets/img/publications/learning-to-learn-autonomous-racing-fig1.png
+        thumbnail_alt: Comparison of task-agnostic and task-oriented exploration during autonomous overtaking
+        thumbnail_width: 900
+        thumbnail_height: 351
+        paper_url: /assets/files/learning-to-learn-autonomous-racing.pdf
 ---
 
 {% include academic-page.html %}
