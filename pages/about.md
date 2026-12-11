@@ -36,7 +36,7 @@ weight: 1
       <span class="about-interest-tag"># Uncertainty-Aware</span>
       <span class="about-interest-tag"># Optimal Policy</span>
       <span class="about-interest-tag"># Autonomous Systems</span>
-      <span class="about-interest-tag"># Reinforcement Learning</span>
+      <span class="about-interest-tag"># Robot Learning</span>
     </div>
     {% include about/skill-icons.html %}
   </div>

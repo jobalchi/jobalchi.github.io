@@ -2,7 +2,7 @@
 name: "End-to-end AD Project"
 year: 2026
 permalink: /projects/end-to-end-ad/
-tools: [End-to-End Driving, Imitation Learning, Reinforcement Learning, Curriculum Learning, Sim-to-Real]
+tools: [End-to-End Driving, Imitation Learning, Robot Learning, Curriculum Learning, Sim-to-Real]
 image: /assets/img/projects/end-to-end-ad/simulation-preview.jpg
 description: Team UNICORN's simulation-centered autonomous racing research, where I work on policy pre-training and post-training, reinforcement learning, and context-aware methods.
 ---
