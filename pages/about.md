@@ -26,10 +26,16 @@ weight: 1
         <i class="fab fa-linkedin-in" aria-hidden="true"></i>
         <span>LinkedIn</span>
       </a>
-      <a class="about-social-link about-social-link-cv" href="{{ '/assets/files/Seongjun_Lee_CV.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Curriculum Vitae" title="CV">
-        <i class="fas fa-file-pdf" aria-hidden="true"></i>
-        <span>CV</span>
-      </a>
+      <div class="about-document-links">
+        <a class="about-social-link about-social-link-cv" href="{{ '/assets/files/Seongjun_Lee_CV.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Curriculum Vitae" title="CV">
+          <i class="fas fa-file-pdf" aria-hidden="true"></i>
+          <span>CV</span>
+        </a>
+        <a class="about-social-link about-social-link-portfolio" href="{{ '/assets/files/Seongjun_Lee_Portfolio.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Portfolio" title="Portfolio (PDF)">
+          <i class="fas fa-briefcase" aria-hidden="true"></i>
+          <span>Portfolio</span>
+        </a>
+      </div>
     </div>
     <div class="about-interest-tags" aria-label="Research interests">
       <span class="about-interest-tag"># Decision-Making</span>
@@ -149,6 +155,11 @@ weight: 1
     margin-top: 1rem;
   }
 
+  .about-document-links {
+    display: flex;
+    gap: inherit;
+  }
+
   .about-social-link {
     display: inline-flex;
     align-items: center;
@@ -183,6 +194,15 @@ weight: 1
   .about-social-link-cv,
   .about-social-link-cv:hover {
     color: #6f42c1;
+  }
+
+  .about-social-link-portfolio,
+  .about-social-link-portfolio:hover {
+    color: #0f766e;
+  }
+
+  [data-theme="dark"] .about-social-link-portfolio {
+    color: #5eead4;
   }
 
   [data-theme="dark"] .about-social-link-github,
